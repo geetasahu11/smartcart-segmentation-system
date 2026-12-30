@@ -1,0 +1,6 @@
+*.csv
+*.xls
+*.xlsx
+.ipynb_checkpoints/
+.vscode/
+__pycache__/
